@@ -76,6 +76,99 @@
                     </p>
                 </div>
             </div>
+            <hr style="margin: 40px 0; border: 1px solid rgba(0,0,0,0.1);">
+
+            <h2 id="futbin">Scraper FutBin FC24</h2>
+            <div class="projet-container">
+                <div class="col-visuals">
+                    <figure>
+                        <div class="image-row">
+                            <img src="img/console_scraper.png" alt="Interface CLI du Scraper FC24">
+                            <img src="img/exemple_json_scraper.png" alt="Exemple Json">
+                        </div>
+                        <figcaption>Interface en Ligne de Commande (CLI)</figcaption>
+                    </figure>
+                </div>
+                <div class="col-infos">
+                    <h3>Fiche Technique</h3>
+                    <table class="tech-table">
+                        <thead>
+                            <tr>
+                                <th>Technologie</th>
+                                <th>Détail</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Langage</td><td>Python 3.10+</td></tr>
+                            <tr><td>Bibliothèques</td><td>Scrapling (DynamicFetcher), Playwright</td></tr>
+                            <tr><td>Type</td><td>Web Scraping / CLI</td></tr>
+                        </tbody>
+                    </table>
+                    <p><strong>Description :</strong> Un scraper robuste pour extraire les attributs détaillés, statistiques et PlayStyles des joueurs d'EA FC 24 depuis Futbin.com vers une base JSON. Il intègre des commandes CLI avancées et des protections anti-bot (délais aléatoires) pour contourner les limitations de requêtes.</p>
+                    <p><a href="https://github.com/SiguWay/Scraper-FutBin-FC24.git" target="_blank">Voir le dépôt GitHub</a></p>
+                </div>
+            </div>
+
+            <hr style="margin: 40px 0; border: 1px solid rgba(0,0,0,0.1);">
+
+            <h2 id="meteo">Station Météo Embarquée (ESP32)</h2>
+            <div class="projet-container">
+                <div class="col-visuals">
+                    <figure>
+                        <img src="img/montage_vue_lcd.jpg" alt="Vue sur l'écran LCD de l'ESP32">
+                        <figcaption>Circuit ESP32 avec capteurs I2C</figcaption>
+                    </figure>
+                </div>
+                <div class="col-infos">
+                    <h3>Fiche Technique</h3>
+                    <table class="tech-table">
+                        <thead>
+                            <tr>
+                                <th>Composant / Techno</th>
+                                <th>Détail</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Microcontrôleur</td><td>ESP32 (C++ / PlatformIO)</td></tr>
+                            <tr><td>Capteur I2C 1</td><td>BMP280 (Pression atmosphérique)</td></tr>
+                            <tr><td>Capteur I2C 2</td><td>HTU21DF / GY-21 (Temp. / Humidité)</td></tr>
+                            <tr><td>Affichage</td><td>Écran LCD 1602 (Module I2C)</td></tr>
+                        </tbody>
+                    </table>
+                    <p><strong>Description :</strong> Système embarqué collectant des données environnementales en temps réel. Le projet inclut l'acquisition analogique (LDR, thermistance NTC) convertie via l'équation de Steinhart-Hart, et l'utilisation optimisée du bus I2C (SDA, SCL) pour la gestion simultanée des capteurs et de l'écran LCD.</p>
+                    <p><a href="https://github.com/SiguWay/station-meteo-esp32.git" target="_blank">Voir le dépôt GitHub</a></p>
+                </div>
+            </div>
+
+            <hr style="margin: 40px 0; border: 1px solid rgba(0,0,0,0.1);">
+
+            <h2 id="qrcode">Générateur QR Code & Hébergeur</h2>
+            <div class="projet-container">
+                <div class="col-visuals">
+                    <figure>
+                        <img src="img/qr_code.png" alt="Interface de l'application QR Code">
+                        <figcaption>Interface Graphique Tkinter</figcaption>
+                    </figure>
+                </div>
+                <div class="col-infos">
+                    <h3>Fiche Technique</h3>
+                    <table class="tech-table">
+                        <thead>
+                            <tr>
+                                <th>Technologie</th>
+                                <th>Détail</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Langage</td><td>Python 3.x</td></tr>
+                            <tr><td>Interface (IHM)</td><td>Tkinter</td></tr>
+                            <tr><td>API Externe</td><td>Litterbox (catbox.moe) via 'requests'</td></tr>
+                        </tbody>
+                    </table>
+                    <p><strong>Description :</strong> Application graphique permettant de générer et personnaliser des QR codes (couleurs, insertion de logo via PIL). Elle intègre une fonctionnalité d'hébergement temporaire (1 heure) de fichiers locaux via une API web pour générer automatiquement le QR code pointant vers le lien hébergé.</p>
+                    <p><a href="https://github.com/SiguWay/Generateur-QR-Code-Python-Tkinter-.git" target="_blank">Voir le dépôt GitHub</a></p>
+                </div>
+            </div>
         </main>
 
         <footer>© 2025 Simon Lambert</footer>

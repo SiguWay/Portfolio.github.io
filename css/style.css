@@ -124,6 +124,31 @@ ul li a {
     border-radius: 8px;
 }
 
+/* Redimensionnement des images de présentation des projets */
+.col-visuals img {
+    max-width: 100%;
+    max-height: 400px;
+    height: auto;          /* Pas de déformation */
+    display: block;        /* Permet de centrer l'image */
+    margin: 0 auto 15px;   /* Centre l'image et ajoute un espace en bas */
+    border-radius: 8px;    /* Ajoute des bords arrondis */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Alignement horizontal des images */
+.image-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;     /* Aligne les images verticalement au centre */
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.image-row img {
+    max-width: 45%;          /* Assure que les deux images rentrent sur la même ligne (45% + 45% + gap) */
+    margin: 0;               /* Annule le margin: 0 auto; précédent pour ces images spécifiques */
+}
+
 /*  RESPONSIVE  */
 @media (max-width: 768px) {
     html,
@@ -169,6 +194,15 @@ ul li a {
     .col-infos {
         overflow-x: auto;
     }
+
+    .image-row {
+            flex-direction: column; /* Passe l'alignement en vertical sur petit écran */
+        }
+
+        .image-row img {
+            max-width: 100%;       /* Les images reprennent toute la largeur disponible */
+            margin-bottom: 15px;   /* Ajoute un espace entre les images quand elles sont empilées */
+        }
 }
 
 #card_back {
